@@ -1,0 +1,25 @@
+
+	                   2	C:\Users\acer\Desktop\SimulasiDrive_D\Folder_1\
+	    New File  		      20	config_1.ini100%  
+	    New File  		      22	database_1.db100%  
+	  New Dir          5	C:\Users\acer\Desktop\SimulasiDrive_D\Folder_1\SubFolder_A\
+	    New File  		      17	aplikasi_1_A.bat100%  
+	    New File  		      17	catatan_1_A.txt100%  
+	    New File  		      17	data_1_A.csv100%  
+	    New File  		      17	dokumen_1_A.pdf100%  
+	    New File  		      18	laporan_1_A.docx100%  
+	  New Dir          5	C:\Users\acer\Desktop\SimulasiDrive_D\Folder_1\SubFolder_B\
+	    New File  		      10	file_b1_1.txt100%  
+	    New File  		      10	file_b2_1.csv100%  
+	    New File  		      10	file_b3_1.docx100%  
+	    New File  		      10	file_b4_1.py100%  
+	    New File  		      10	file_b5_1.jpg100%  
+	  New Dir          6	C:\Users\acer\Desktop\SimulasiDrive_D\Folder_1\SubFolder_C\
+	    New File  		      10	file_c1_1.txt100%  
+	    New File  		      10	file_c2_1.ini100%  
+	    New File  		      10	file_c3_1.pdf100%  
+	    New File  		      10	file_c4_1.xml100%  
+	    New File  		      10	file_c5_1.csv100%  
+	    New File  		      10	file_c6_1.py100%  
+Backup selesai pada 06/12/2025 23:25:30,18 
+Email berhasil dikirim ke raditya.firmansyah2160@sma.belajar.id. 
